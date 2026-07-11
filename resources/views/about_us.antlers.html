@@ -1,0 +1,73 @@
+<div id="page-template" class="about-page">
+    <div id="page-template-header" style="background-image:url({{ glide:header_image width="1920" height="354" }})";>
+        <div id="page-template-header-overlay"></div>
+        <div class="row">
+            <div class="small-12 columns">
+                <p class="subtitle">{{ subtitle }}</p>
+                <h1 id="page-template-header-title">{{ title }}</h1>
+            </div>
+        </div>
+    </div>
+    <div id="page-template-content">
+        <img id="page-template-content-star" src="/images/inner-page-star-top-half.png">
+        <div class="row">
+            <div class="small-12 medium-6 columns">
+                <div class="content-block">
+                    <img class="content-block-image" src="{{ glide:content_block_left_image width="600" height="360" quality="100" }}" alt="{{ content_block_left_image:alt }}">
+                    <h3 class="content-block-title">{{ content_block_left_title }}</h3>
+                    <div class="content-block-description">
+                        {{ content_block_left_description }}
+                    </div>
+                    <p class="content-block-cta"><a href="/sir-james-reckitt" class="button">Learn More</a></p>
+                </div>
+            </div>
+            <div class="small-12 medium-6 columns">
+                <div class="content-block">
+                    <img class="content-block-image" src="{{ glide:content_block_right_image width="600" height="360" }}" alt="{{ content_block_right_image:alt }}">
+                    <h3 class="content-block-title">{{ content_block_right_title }}</h3>
+                    <div class="content-block-description">
+                        {{ content_block_right_description }}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="about-page-bottom">
+        <div class="row">
+            <div class="small-12 columns">
+                <p class="subtitle">{{ stats_subtitle }}</p>
+                <h3 class="about-page-bottom-title">{{ stats_title }}</h3>
+            </div>
+        </div>
+        <div class="row">
+            <div class="small-12 medium-6 columns">
+                <div class="content-block">
+                    <a class="hide-for-large" target="_blank" title="{{ charitable_giving_title }}" href="{{ glide:charitable_giving_image_popup quality="100" }}">
+                        <img class="content-block-image" src="{{ glide:charitable_giving_image width="594" height="388" quality="100" }}" alt="{{ charitable_giving_image:alt }}">
+                    </a>
+                    <a class="show-for-large" title="{{ charitable_giving_title }}" data-rel="lightcase" href="{{ glide:charitable_giving_image_popup width="750" height="500" quality="100" }}">
+                        <img class="content-block-image" src="{{ glide:charitable_giving_image width="594" height="388" quality="100" }}" alt="{{ charitable_giving_image:alt }}">
+                    </a>
+                    <h3 class="content-block-title">{{ charitable_giving_title }}</h3>
+                    <div class="content-block-description">
+                        {{ charitable_giving_description }}
+                    </div>
+                </div>
+            </div>
+            <div class="small-12 medium-6 columns">
+                <div class="content-block">
+                    <a class="hide-for-large" title="{{ what_we_fund_title }}" target="_blank" href="{{ glide:what_we_fund_image_popup quality="100" }}">
+                        <img class="content-block-image" src="{{ glide:what_we_fund_image width="594" height="388" quality="100" }}" alt="{{ charitable_giving_image:alt }}">
+                    </a>
+                    <a class="show-for-large" title="{{ what_we_fund_title }}" data-rel="lightcase" href="{{ glide:what_we_fund_image_popup width="750" height="500" quality="100" }}">
+                        <img class="content-block-image" src="{{ glide:what_we_fund_image width="594" height="388" quality="100" }}" alt="{{ charitable_giving_image:alt }}">
+                    </a>
+                    <h3 class="content-block-title">{{ what_we_fund_title }}</h3>
+                    <div class="content-block-description">
+                        {{ what_we_fund_description }}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

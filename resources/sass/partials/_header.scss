@@ -1,0 +1,184 @@
+header {
+    .title-bar {
+        height: rem-calc(103);
+        &-logo {
+            max-width: unset;
+        }
+        .offcanvas-icon {
+            background-color: $purple;
+            color: $white;
+            font-size: rem-calc(35);
+            padding: rem-calc(10 15);
+        }
+    }
+    .desktop-nav {
+        padding: rem-calc(22 0);
+        background-color: $white;
+        &-logo {
+            max-width: unset;
+        }
+        .navigation {
+            ul.dropdown {
+                li {
+                    &:first-of-type {
+                        > a {
+                            padding-left: 0;
+                        }
+                    }
+                    &:last-of-type {
+                        > a {
+                            padding-right: 0;
+                        }
+                    }
+                    > a {
+                        font-size: rem-calc(18);
+                        font-weight: 400;
+                        color: $grey;
+                        transition: color 0.3s;
+                        padding: 0;
+                        font-family: $header-font-family;
+                        padding: rem-calc(0 20);
+                        span {
+                            position: relative;
+                            display: inline-block;
+                        }
+                    }
+                    &.active,
+                    &:hover {
+                        > a {
+                            background: none;
+                            color: $pink;
+                            span {
+                            }
+                        }
+                    }
+                }
+                .is-dropdown-submenu-parent {
+                    position: relative;
+                    z-index: 999999 !important;
+                    > a {
+                        font-size: rem-calc(18);
+                        font-weight: bold;
+                        color: $pink;
+                        padding: 0;
+                        font-family: $header-font-family;
+                        span {
+                            padding: rem-calc(0 37 0 20);
+                        }
+                        &:after {
+                            border: none;
+                            content: "\f107";
+                            font-family: "Font Awesome 5 Pro";
+                            position: absolute;
+                            right: rem-calc(30);
+                            font-size: rem-calc(20);
+                            margin-top: rem-calc(-10);
+                            color: $pink;
+                        }
+                    }
+                    &:hover,
+                    &:visited {
+                        > a {
+                            background-color: #EAEAEA;
+                            color: $pink !important;
+                            &:after {
+                                border: none;
+                                color: $pink !important;
+                            }
+                        }
+                    }
+                }
+            }
+            ul.is-dropdown-submenu {
+                border: none;
+                background-color: #EAEAEA;
+                padding: rem-calc(10 10 30 10);
+                min-width: rem-calc(300);
+                li.is-submenu-item {
+                    &:last-of-type {
+                        border-bottom: none;
+                    }
+                    a {
+                        text-align: left;
+                        color: $pink;
+                        font-size: rem-calc(16);
+                        width: 100%;
+                        text-transform: none;
+                        font-family: $header-font-family;
+                        span {
+                            padding: rem-calc(10 10);
+                            line-height: rem-calc(15);
+                            width: 100%;
+                            &:before {
+                                height: 0;
+                            }
+                        }
+                    }
+                    &:hover {
+                        a {
+                            color: $pink;
+                        }
+                    }
+                    &.active {
+                        a {
+                            color: $pink;
+                            width: 100%;
+                        }
+                    }
+                }
+            }
+        }
+        .contact-us {
+            .button {
+                font-size: rem-calc(18);
+                padding-left: rem-calc(45) !important;
+                padding-right: rem-calc(45) !important;
+                margin-bottom: 0;
+                &.is-active,
+                &:hover {
+                    background-color: darken($pink, 10);
+                }
+            }
+        }
+    }
+}
+@media only screen and (min-width: 1025px) and (max-width: 1110px) {
+    header {
+        .desktop-nav {
+            .navigation {
+                ul.dropdown {
+                    li {
+                        &:first-of-type {
+                            > a {
+                                padding-left: rem-calc(10);
+                            }
+                        }
+                        &:last-of-type {
+                            > a {
+                                padding-right: rem-calc(10);
+                            }
+                        }
+                        > a {
+                            padding: rem-calc(0 10);
+                            font-size: rem-calc(17);
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+@media only screen and (min-width: 1025px) and (max-width: 1220px) {
+    header {
+        .desktop-nav {
+            .contact-us {
+                text-align: center !important;
+                .button {
+                    padding-left: rem-calc(25) !important;
+                    padding-right: rem-calc(25) !important;
+                }
+            }
+        }
+    }
+}
+

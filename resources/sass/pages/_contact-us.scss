@@ -1,0 +1,108 @@
+.contact-page {
+    background-color: $cream;
+    &-area {
+        &-form {
+            padding: rem-calc(40 20);
+            &-call {
+                p {
+                    color: $black;
+                    font-size: rem-calc(15);
+                    lin-height: 1.2;
+                    font-weight: bold;
+                    text-align: center;
+                    margin-bottom: 0;
+                }
+            }
+        }
+        &-white {
+            background-color: $white;
+            padding: rem-calc(40 20);
+            &-links {
+                &-block {
+                    padding: rem-calc(60 30);
+                    position: relative;
+                    background-size: cover;
+                    margin-bottom: rem-calc(10);
+                    &-overlay {
+                        position: absolute;
+                        top: 0;
+                        bottom: 0;
+                        right: 0;
+                        left: 0;
+                        background-color: rgba(0, 0, 0, 0.5);
+                    }
+                    &-title {
+                        color: $white;
+                        font-weight: bold;
+                        font-family: $header-font-family;
+                        font-size: rem-calc(22);
+                        line-height: 1;
+                        position: relative;
+                        z-index: 10;
+                        margin-bottom: 0;
+                        width: 100%;
+                        i {
+                            float: right;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+@include breakpoint(medium) {
+    .contact-page {
+        background-color: $cream;
+        &-area {
+            &-form {
+                padding: rem-calc(40 0 100);
+            }
+            &-white {
+                background-color: $white;
+                padding: rem-calc(40 30 100);
+            }
+        }
+    }
+}
+@include breakpoint(large) {
+    .contact-page {
+        overflow-x: hidden;
+        &-area {
+            &-form {
+                padding: rem-calc(80 60 100);
+                &-call {
+                    p {
+                        text-align: left;
+                    }
+                }
+            }
+            &-white {
+                position: relative;
+                padding: rem-calc(95 30 100);
+                &:before {
+                    content: "";
+                    position: absolute;
+                    top: 0;
+                    bottom: 0;
+                    width: rem-calc(9999);
+                    left: 100%;
+                    background: $white;
+                }
+                &-links {
+                    a:hover {
+                        text-decoration: none;
+                        .contact-page-area-white-links-block {
+                            &-overlay {
+                                transition: 0.3s background-color;
+                                background-color: rgba(0, 0, 0, 0.4);
+                            }
+                        }
+                    }
+                    &-block {
+                        padding: rem-calc(60 40);
+                    }
+                }
+            }
+        }
+    }
+}

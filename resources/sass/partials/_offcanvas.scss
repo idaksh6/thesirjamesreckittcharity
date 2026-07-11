@@ -1,0 +1,48 @@
+.off-canvas-wrapper {
+    overflow: visible;
+}
+.off-canvas {
+    box-shadow: none !important;
+    background-color: $white;
+    text-align: center;
+    &-image {
+        margin: rem-calc(30 auto 20);
+    }
+    ul.vertical.menu {
+        background-color: $white;
+        li {
+            margin-bottom: rem-calc(5);
+            a {
+                background-color: $white;
+                font-weight: 400;
+                color: $grey;
+                font-size: rem-calc(18);
+                padding: rem-calc(10 15);
+                font-family: $header-font-family;
+            }
+            &.is-active {
+                a {
+                    color: $pink !important;
+                }
+            }
+        }
+    }
+    &-hr {
+        height: rem-calc(2);
+        background-color: $purple;
+        width: 80%;
+        margin: rem-calc(25 auto 10);
+    }
+    &-button {
+        margin-bottom: 0;
+        .button {
+            margin: rem-calc(15 auto 20);
+            font-size: rem-calc(18);
+            padding-left: rem-calc(32) !important;
+            padding-right: rem-calc(32) !important;
+            &.is-active {
+                background-color: $purple;
+            }
+        }
+    }
+}

@@ -1,0 +1,31 @@
+.casetudies-page {
+    #page-template-content {
+        padding-bottom: rem-calc(10);
+    }
+    &-area {
+        &-block {
+            text-align: center;
+            &-image {
+                margin-bottom: rem-calc(30);
+                background-size: cover;
+                background-position: center;
+                height: rem-calc(377);
+                position: relative;
+                &-icon {
+                    position: absolute;
+                    left: rem-calc(10);
+                    bottom: rem-calc(10);
+                }
+            }
+        }
+    }
+}
+@include breakpoint(medium) {
+    .casetudies-page {
+        &-area {
+            &-block {
+                text-align: left;
+            }
+        }
+    }
+}

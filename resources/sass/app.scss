@@ -1,0 +1,52 @@
+@charset "UTF-8";
+
+// fonts
+@import "settings/colors";
+
+// slick
+@import "~slick-carousel/slick/slick.css";
+@import "~slick-carousel/slick/slick-theme.css";
+@import "~animate.css/animate.css";
+
+// foundation
+@import "settings/foundation"; // so we can override foundation settings
+$xy-grid: false;
+@import "~foundation-sites/scss/foundation"; // import foundation
+@include foundation-everything(true); // we want everything
+
+// font awesome
+$fa-font-path: "../webfonts";
+@import "~@fortawesome/fontawesome-pro/scss/fontawesome";
+@import "~@fortawesome/fontawesome-pro/scss/solid";
+@import "~@fortawesome/fontawesome-pro/scss/light";
+@import "~@fortawesome/fontawesome-pro/scss/regular";
+@import "~@fortawesome/fontawesome-pro/scss/brands";
+
+// lightcase
+$lightcase-custom: (
+    "font-path": "~lightcase/src/fonts/"
+);
+@import "~lightcase/src/scss/lightcase";
+
+// aos
+@import '~aos/dist/aos.css';
+
+// partials
+@import "settings/global";
+@import "partials/buttons";
+@import "partials/header";
+@import "partials/footer";
+@import "partials/offcanvas";
+@import "partials/forms";
+@import "partials/pagination";
+@import "partials/page-slideshow";
+@import "partials/apply-block";
+
+// pages
+@import "pages/inner-page";
+@import "pages/homepage";
+@import "pages/about-us";
+@import "pages/contact-us";
+@import "pages/history";
+@import "pages/case-studies";
+@import "pages/apply";

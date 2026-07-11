@@ -1,0 +1,44 @@
+<header>
+    <div class="desktop-nav show-for-large">
+        <div class="row align-middle collapse">
+            <div class="small-3 columns">
+                <a href="/">
+                    <img class="desktop-nav-logo animated infinite bounce" src="/images/logo@2x.png" alt="Sir James Reckitt Charity Logo" width="282" height="87">
+                </a>
+            </div>
+            <div class="small-7 columns text-center menu-centered navigation">
+                <ul class="dropdown menu" data-dropdown-menu>
+                    {{ nav:main_navigation }}
+                        <li class="{{ if is_current }}active {{ elseif current_uri | segment:1 === url }}active {{ endif }}">
+                            <a href="{{ url }}"><span>{{ title }}</span></a>
+                            {{ if children }}
+                            <ul class="menu">
+                                {{ children }}
+                                    <li><a href="{{ url }}">{{ title }}</a></li>
+                                {{ /children }}
+                            </ul>
+                            {{ /if }}
+                        </li>
+                    {{ /nav:main_navigation }}
+                </ul>
+            </div>
+            <div class="small-2 columns contact-us text-right">
+                <a href="/apply" class="button {{ if current_uri | segment:1 === 'apply' }} is-active {{ endif }}">Apply</a>
+            </div>
+        </div>
+    </div>
+    <div class="title-bar hide-for-large">
+        <div class="title-bar-left">
+            <div class="title-bar-title">
+                <a href="/">
+                    <img class="title-bar-logo" src="/images/logo@2x.png" alt="Sir James Reckitt Charity Logo" width="282" height="87">
+                </a>
+            </div>
+        </div>
+        <div class="title-bar-right">
+            <button class="offcanvas-icon" type="button" data-open="offcanvas">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </div>
+</header>

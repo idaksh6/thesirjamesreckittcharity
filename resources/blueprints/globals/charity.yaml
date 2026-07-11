@@ -1,0 +1,26 @@
+sections:
+  main:
+    display: Main
+    fields:
+      -
+        handle: charity_name
+        field:
+          input_type: text
+          antlers: false
+          display: 'Charity Name'
+          type: text
+          icon: text
+          width: 50
+          listable: hidden
+          instructions_position: above
+      -
+        handle: charity_no
+        field:
+          input_type: text
+          antlers: false
+          display: 'Charity No'
+          type: text
+          icon: text
+          width: 50
+          listable: hidden
+          instructions_position: above

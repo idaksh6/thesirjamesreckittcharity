@@ -1,0 +1,44 @@
+<div id="page-template" class="casetudies-page">
+    <div id="page-template-header" style="background-image:url({{ glide:header_image width="1920" height="354" }})";>
+    <div id="page-template-header-overlay"></div>
+        <div class="row">
+            <div class="small-12 columns">
+                <p class="subtitle">{{ subtitle }}</p>
+                <h1 id="page-template-header-title">{{ title }}</h1>
+            </div>
+        </div>
+    </div>
+    <div id="page-template-content">
+        <img id="page-template-content-star" src="/images/inner-page-star-top-half.png">
+        {{ if content }}
+            <div class="row">
+                <div class="small-12 columns" id="page-template-content-inner">
+                    {{ content }}
+                </div>
+            </div>
+        {{ /if }}
+        <div class="casetudies-page-area">
+            <div class="row">
+                <div class="small-12 columns">
+                    <div class="row  small-up-1 large-up-2">
+                        {{ case_study_items }}
+                            <div class="column column-block">
+                                <div class="casetudies-page-area-block">
+                                    <div class="casetudies-page-area-block-image" style="background-image:url({{ glide:case_study_image width="595" height="380" }})";>
+                                        <img class="casetudies-page-area-block-image-icon" src="{{ glide:case_study_logo height="75" width="180" quality="100" }}">
+                                    </div>
+                                    <div class="casetudies-page-area-block-content">
+                                        <h4 class="casetudies-page-area-block-title">{{ case_study_title }}</h4>
+                                        <div class="casetudies-page-area-block-description read-more">
+                                            {{ case_study_description}}
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        {{ /case_study_items }}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

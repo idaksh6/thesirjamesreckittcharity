@@ -1,0 +1,84 @@
+<div id="page-template" class="apply-page">
+    <div id="page-template-header" style="background-image:url({{ glide:header_image width="1920" height="354" }})";>
+        <div id="page-template-header-overlay"></div>
+        <div class="row">
+            <div class="small-12 columns">
+                <p class="subtitle">{{ subtitle }}</p>
+                <h1 id="page-template-header-title">{{ title }}</h1>
+            </div>
+        </div>
+    </div>
+    <div id="page-template-content">
+        <img id="page-template-content-star" src="/images/inner-page-star-top-half.png">
+        {{ if content }}
+        <div class="row">
+            <div class="small-12 columns" id="page-template-content-inner">
+                {{ content }}
+            </div>
+        </div>
+        {{ /if }}
+        <div class="apply-page-top-area">
+            <div class="row">
+                <div class="small-12 medium-6 columns">
+                    <div class="apply-page-top-area-block organisation">
+                        <p class="apply-page-top-area-block-title">{{ apply_organisation_title }}</p>
+                        <div class="apply-page-top-area-block-description">
+                            {{ apply_organisation_description }}
+                        </div>
+                        <p class="apply-page-top-area-block-cta"><a target="_blank" href="{{ apply_organisation_link }}" class="button expanded">Apply Online</a></p>
+                        <p class="apply-page-top-area-block-terms">
+                            By applying you accept our <a href="/privacy-policy">privacy policy</a> and terms and conditions.
+                        </p>
+                    </div>
+                </div>
+                <div class="small-12 medium-6 columns">
+                    <div class="apply-page-top-area-block individual">
+                        <p class="apply-page-top-area-block-title">{{ apply_individual_title }}</p>
+                        <div class="apply-page-top-area-block-description">
+                            {{ apply_individual_description }}
+                        </div>
+                        <p class="apply-page-top-area-block-cta"><a target="_blank" href="{{ apply_individual_document:url }}" class="button purple expanded">Download and Apply</a></p>
+                        <p class="apply-page-top-area-block-terms">
+                            By applying you accept our <a href="/privacy-policy">privacy policy</a> and terms and conditions.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="apply-page-middle-area">
+            <div class="row">
+                <div class="small-12 columns">
+                    <h3 class="apply-page-middle-area-title">{{ what_you_need_title }}</h3>
+                    <div class="apply-page-middle-area-inner">
+                        <p class="apply-page-middle-area-inner-title">{{ what_you_need_subtitle }}</p>
+                        <div class="row">
+                            <div class="small-12 medium-6 large-7 columns">
+                                {{ what_you_need_content_left }}
+                            </div>
+                            <div class="small-12 medium-6 large-5 columns">
+                                {{ what_you_need_content_right }}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="apply-page-faq-area">
+            <div class="row">
+                <div class="small-12 columns">
+                    <h3 class="apply-page-faq-area-title">{{ faq_title }}</h3>
+                    <ul class="accordion" data-accordion data-multi-expand="true" data-allow-all-closed="true">
+                        {{ faq_items }}
+                            <li class="accordion-item" data-accordion-item>
+                                <a href="#" class="accordion-title">{{ question }}</a>
+                                <div class="accordion-content" data-tab-content>
+                                    {{ answer }}
+                                </div>
+                            </li>
+                        {{ /faq_items }}
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

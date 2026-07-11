@@ -1,0 +1,11 @@
+name: Kelly
+roles:
+  - admin
+groups:
+  - admin
+id: 651e3792-7e4a-418b-80d0-261230908fec
+password_hash: $2y$10$AxmpumIzqmE3dros8/ldWu8WsOtw1CyWRXj4pkxD730ObX/cdYKUe
+preferences:
+  forms:
+    contact_us_form:
+      per_page: 500

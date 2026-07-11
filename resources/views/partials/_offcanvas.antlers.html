@@ -1,0 +1,19 @@
+<a href="/">
+    <img class="off-canvas-image" src="/images/offcanvas-logo.png" alt="Sir James Reckitt Charity Logo">
+</a>
+<ul class="vertical menu">
+    {{ nav:main_navigation }}
+        <li class="{{ if is_current }}is-active {{ elseif current_uri | segment:1 === url }}is-active {{ endif }}">
+            <a href="{{ url }}">{{ title }}</a>
+            {{ if children }}
+                <ul class="menu">
+                    {{ children }}
+                        <li><a href="{{ url }}">{{ title }}</a></li>
+                    {{ /children }}
+                </ul>
+            {{ /if }}
+        </li>
+    {{ /nav:main_navigation }}
+</ul>
+<div class="off-canvas-hr"></div>
+<p class="off-canvas-button"><a href="/apply" class="button {{ if current_uri | segment:1 === 'apply' }} is-active  {{ endif }}">Apply</a></p>

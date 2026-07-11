@@ -1,0 +1,98 @@
+.apply-page {
+    &-top-area {
+        &-block {
+            border-top: rem-calc(13) solid $pink;
+            background-color: $cream;
+            padding: rem-calc(40 30);
+            margin-bottom: rem-calc(40);
+            &-title {
+                @extend h4;
+                margin-bottom: rem-calc(30);
+                color: $pink;
+            }
+            &-description {
+                padding-bottom: rem-calc(30);
+            }
+            &-terms {
+                font-size: rem-calc(14);
+                color: $light-grey;
+                margin-bottom: 0;
+            }
+            &.individual {
+                border-top: rem-calc(13) solid $purple;
+                .apply-page-top-area-block-title {
+                    color: $purple;
+                }
+            }
+        }
+    }
+    &-middle-area {
+        margin-bottom: rem-calc(40);
+        &-title {
+            font-size: rem-calc(25);
+            margin-bottom: rem-calc(35);
+        }
+        &-inner {
+            background-color: $cream;
+            padding: rem-calc(35 30 65);
+            &-title {
+                font-size: rem-calc(18);
+                margin-bottom: rem-calc(20);
+            }
+            ul {
+                @extend .bullet-list;
+            }
+        }
+    }
+    &-faq-area {
+        &-title {
+            font-size: rem-calc(25);
+            margin-bottom: rem-calc(35);
+        }
+        .accordion {
+            margin-bottom: rem-calc(40);
+            li {
+                margin-bottom: rem-calc(10);
+                .accordion-title {
+                    border: 0;
+                    font-size: rem-calc(18);
+                    font-weight: bold;
+                    color: $pink;
+                    background-color: $cream;
+                    font-family: $header-font-family;
+                    padding: rem-calc(40 60 40 30);
+                    position: relative;
+                    line-height: 1.4;
+                    &:before {
+                        right: rem-calc(30);
+                    }
+                }
+                .accordion-content {
+                    border: 0;
+                    background-color: $cream;
+                    padding: rem-calc(0 30 20);
+                }
+            }
+        }
+    }
+}
+@include breakpoint(large) {
+    .apply-page {
+        &-middle-area {
+            &-inner {
+                &-title {
+                    font-size: rem-calc(35);
+                }
+            }
+        }
+        &-faq-area {
+            .accordion {
+                li {
+                    .accordion-title {
+                        font-size: rem-calc(23);
+                    }
+                }
+            }
+        }
+    }
+}

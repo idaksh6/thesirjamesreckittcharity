@@ -1,0 +1,67 @@
+#page-template {
+    &-header {
+        background-color: $light-grey;
+        padding: rem-calc(90 0);
+        background-size: cover;
+        background-position: center center;
+        position: relative;
+        text-align: center;
+        &-overlay {
+            background-color: rgba(75, 75, 75, 0.5);
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            right: 0;
+            left: 0;
+        }
+        .subtitle {
+            color: $white;
+            position: relative;
+            z-index: 1;
+            line-height: 1;
+            margin-bottom: rem-calc(10);
+        }
+        &-title {
+            color: $white;
+            position: relative;
+            z-index: 1;
+            line-height: 1;
+            margin-bottom: 0;
+        }
+    }
+    &-content {
+        padding: rem-calc(144 0 55);
+        position: relative;
+        &-star {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            margin-left: rem-calc(-97.5);
+        }
+        &-inner {
+            margin-bottom: rem-calc(50);
+        }
+        ul {
+            //@extend .tick-list;
+        }
+    }
+}
+
+@include breakpoint(medium) {
+    #page-template {
+        &-header {
+            padding: rem-calc(120 0);
+        }
+    }
+}
+
+@include breakpoint(large) {
+    #page-template {
+        &-header {
+            padding: rem-calc(133 0 152);
+        }
+        &-content {
+            padding: rem-calc(144 0 101);
+        }
+    }
+}

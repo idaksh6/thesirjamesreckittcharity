@@ -1,0 +1,62 @@
+sections:
+  scripts:
+    display: Scripts
+    fields:
+      -
+        handle: google_analytics_snippet
+        field:
+          theme: material
+          mode: javascript
+          indent_type: tabs
+          indent_size: 4
+          key_map: default
+          line_numbers: true
+          line_wrapping: true
+          display: 'Google Analytics Snippet (GA4)'
+          type: code
+          icon: code
+          listable: hidden
+          instructions: 'Please include start and end tags'
+      -
+        handle: google_tag_manager
+        field:
+          theme: material
+          mode: htmlmixed
+          indent_type: tabs
+          indent_size: 4
+          key_map: default
+          line_numbers: true
+          line_wrapping: true
+          display: 'Google Tag Manager'
+          type: code
+          icon: code
+          listable: hidden
+      -
+        handle: facebook_pixel
+        field:
+          theme: material
+          mode: htmlmixed
+          indent_type: tabs
+          indent_size: 4
+          key_map: default
+          line_numbers: true
+          line_wrapping: true
+          display: 'Facebook Pixel'
+          type: code
+          icon: code
+          listable: hidden
+      -
+        handle: bugherd_snippet
+        field:
+          theme: material
+          mode: htmlmixed
+          indent_type: tabs
+          indent_size: 4
+          key_map: default
+          line_numbers: true
+          line_wrapping: true
+          display: 'BugHerd Snippet'
+          type: code
+          icon: code
+          instructions: 'Please include start and end tags'
+          listable: hidden

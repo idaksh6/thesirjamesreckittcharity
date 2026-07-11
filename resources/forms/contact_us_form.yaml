@@ -1,0 +1,7 @@
+title: 'Contact Us Form'
+email:
+  -
+    id: mnyexps7
+    to: kelly@thesirjamesreckittcharity.org.uk
+    reply_to: '{{ email }}'
+    subject: 'New contact enquiry'

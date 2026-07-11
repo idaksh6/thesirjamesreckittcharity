@@ -1,0 +1,71 @@
+<div id="page-template" class="contact-page">
+    {{ if content }}
+        <div id="page-template-content">
+            <img id="page-template-content-star" src="/images/inner-page-star-top-half.png">
+            <div class="row">
+                <div class="small-12 columns" id="page-template-content-inner">
+                    {{ content }}
+                </div>
+            </div>
+        </div>
+    {{ /if }}
+    <div class="contact-page-area">
+        <div class="row">
+            <div class="small-12 large-8 columns">
+                <div class="row align-center">
+                    <div class="small-12 medium-10 large-12 columns">
+                        <div class="contact-page-area-form">
+                            <h1 class="contact-page-area-form-title">{{ title }}</h1>
+                            {{ form:contact_us_form error_redirect="#contact-form" redirect="/enquiry-received" }}
+                                {{ fields }}
+                                <div class="row">
+                                    <div class="small-12 columns">
+                                        <label for="{{ handle }}">{{ display }}</label>
+                                        {{ field }}
+                                        {{ if error }}
+                                        <span class="form-error is-visible">{{ error }}</span>
+                                        {{ /if }}
+                                    </div>
+                                </div>
+                                {{ /fields }}
+                                <div class="row">
+                                    <div class="small-12 columns">
+                                        <button type="submit" class="button expanded">Send</button>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="small-12 columns">
+                                        <p class="form-terms">By applying you accept our <a href="/privacy-policy">privacy policy</a> and terms and conditions.</p>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="small-12 columns">
+                                        <div class="contact-page-area-form-call">{{ contact_us_text }}</div>
+                                    </div>
+                                </div>
+                            {{ /form:contact_us_form }}
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="small-12 large-4 columns contact-page-area-white">
+                <div class="row align-center">
+                    <div class="small-12 medium-10 large-12 columns">
+                        <div class="contact-page-area-white-links">
+                            <h3 class="contact-page-area-white-links-subtitle">{{ subtitle }}</h3>
+                            {{ helpful_links }}
+                            <a href="{{ helpful_link_url }}">
+                                <div class="contact-page-area-white-links-block" style="background-image:url({{ glide:helpful_link_image width="400" height="165" }});">
+                                    <div class="contact-page-area-white-links-block-overlay"></div>
+                                    <p class="contact-page-area-white-links-block-title">{{ helpful_link_text }} <i class="far fa-long-arrow-right"></i></p>
+                                </div>
+                            </a>
+                            {{ /helpful_links }}
+                         </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

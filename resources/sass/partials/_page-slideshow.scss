@@ -1,0 +1,46 @@
+.page-slider {
+    padding: rem-calc(30 0 0);
+    &-container {
+        display: none;
+        &.slick-initialized {
+            display: block;
+        }
+        .slick-slide {
+            padding: rem-calc(5);
+            img {
+                display: block;
+                margin: 0 auto;
+            }
+        }
+        .slick-dots {
+            position: relative;
+            width: auto;
+            bottom: rem-calc(-15);
+            li {
+                height: rem-calc(10);
+                width: rem-calc(10);
+                padding-top: 0;
+                overflow: hidden;
+                button {
+                    height: rem-calc(9);
+                    width: rem-calc(9);
+                    background-color: $pink;
+                    border-radius: 50%;
+                    margin: 0 auto;
+                    font-size: 0;
+                    &:before {
+                        display: none;
+                    }
+                }
+                &.slick-active {
+                    padding-top: 0;
+                    button {
+                        height: rem-calc(9);
+                        width: rem-calc(9);
+                        background-color: $purple;
+                    }
+                }
+            }
+        }
+    }
+}

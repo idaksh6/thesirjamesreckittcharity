@@ -1,0 +1,54 @@
+/* Admin panel overrides  */
+
+.nav-main li a:hover {
+    color: #EB1164;
+}
+
+.btn-dropdown-primary,
+.btn-primary {
+    --text-opacity: 1;
+    color: #fff;
+    color: rgba(255, 255, 255, var(--text-opacity));
+    background: linear-gradient(180deg, #354190, #354190);
+    border: 1px solid #354190;
+    box-shadow: inset 0 1px 0 0 #354190, 0 1px 0 0 rgba(25, 30, 35, 0.05), 0 0 0 0 transparent;
+}
+
+.btn-dropdown-primary :active:not(:disabled),
+.btn-dropdown-primary:hover:not(:disabled),
+.btn-primary :active:not(:disabled),
+.btn-primary:hover:not(:disabled) {
+    background: linear-gradient(180deg, #354190, #354190);
+    border: 1px solid #354190;
+    box-shadow: inset 0 1px 0 0 #354190, 0 1px 0 0 rgba(25, 30, 35, 0.05), 0 0 0 0 transparent;
+}
+
+.nav-main-inner h6 {
+    color: #4B4B4B;
+}
+
+.nav-main li.current > a i {
+    --bg-opacity: 1;
+    color: #fff;
+    background-color: #354190;
+    background-color: rgba(222, 61, 175, var(--bg-opacity));
+}
+
+.global-header .white-label-logo {
+    max-height: 60px !important;
+    max-width: inherit !important;
+}
+
+.page-wrapper.max-w-xl {
+    max-width: 80em !important;
+}
+
+.dropdown-list .popover-content a:hover,
+.dropdown-list .popover-content button:hover {
+    --bg-opacity: 1;
+    background-color: #EB1164;
+    background-color: rgba(222, 61, 175, var(--bg-opacity));
+    --text-opacity: 1;
+    color: #fff;
+    color: rgba(255, 255, 255, var(--text-opacity));
+}

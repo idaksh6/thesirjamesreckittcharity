@@ -1,0 +1,4 @@
+admin:
+  title: admin
+  roles:
+    - admin

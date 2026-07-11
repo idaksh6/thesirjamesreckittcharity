@@ -1,0 +1,45 @@
+.history-page {
+    #page-template-content {
+        padding-bottom: 0;
+    }
+    &-middle-area {
+        padding: rem-calc(60 0);
+        text-align: center;
+        background-position: center;
+        background-size: cover;
+        background-color: $purple;
+        background-image: url('/images/philanthropy-bg-image.jpg');
+        &-title {
+            color: $white;
+        }
+        &-description {
+            color: $white;
+            p {
+                color: $white;
+            }
+        }
+    }
+    &-bottom-area {
+        padding: rem-calc(60 0);
+    }
+}
+@include breakpoint(large) {
+    .history-page {
+        &-middle-area {
+            padding: rem-calc(100 0 80);
+        }
+    }
+}
+@include breakpoint(large) {
+    .history-page {
+        #page-template-content {
+            padding-bottom: rem-calc(102);
+        }
+        &-middle-area {
+            padding: rem-calc(133 0 123);
+        }
+        &-bottom-area {
+            padding-bottom: rem-calc(102);
+        }
+    }
+}

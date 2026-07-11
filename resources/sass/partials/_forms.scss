@@ -1,0 +1,34 @@
+form {
+    label {
+        font-family: $header-font-family;
+        color: $dark-grey;
+        font-weight: bold;
+        font-size: rem-calc(18);
+        margin-bottom: rem-calc(8);
+    }
+    .form-terms {
+        color: $light-grey;
+        font-size: rem-calc(14);
+        lin-height: 1.2;
+        font-weight: 400;
+        text-align: center;
+    }
+    .button {
+        margin-top: rem-calc(12);
+        margin-bottom: rem-calc(22);
+    }
+}
+
+
+@include breakpoint(small only) {
+    form {
+
+    }
+}
+@include breakpoint(medium) {
+    form {
+        .form-terms {
+            text-align: left;
+        }
+    }
+}

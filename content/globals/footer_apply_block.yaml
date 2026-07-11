@@ -1,0 +1,20 @@
+title: 'Footer Apply Block'
+data:
+  title: 'How to apply'
+  description:
+    -
+      type: paragraph
+      content:
+        -
+          type: text
+          text: 'We welcome applications from charities and organizations associated with Hull and East '
+        -
+          type: hard_break
+        -
+          type: text
+          text: 'Yorkshire or with the Society of Friends (Quakers). '
+        -
+          type: hard_break
+        -
+          type: text
+          text: 'You can apply online in just 30 minutes.'

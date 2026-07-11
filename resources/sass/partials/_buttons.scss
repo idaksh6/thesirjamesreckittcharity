@@ -1,0 +1,21 @@
+.button {
+    @extend .button;
+    background-color: $pink;
+    border-radius: rem-calc(25);
+    padding: rem-calc(15 45) !important;
+    font-size: rem-calc(18);
+    transition: background-color 0.3s;
+    font-weight: 700;
+    font-family: $header-font-family;
+    &:hover,
+    &:focus {
+        background-color: darken($pink, 10);
+    }
+    &.purple {
+        background-color: $purple;
+        &:hover,
+        &:focus {
+            background-color: darken($purple, 10);
+        }
+    }
+}

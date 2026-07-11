@@ -1,0 +1,15 @@
+name: Eyeweb
+super: true
+id: 6fc24108-3e8c-4576-971c-149c6d519e89
+password_hash: $2y$10$DPq0UKapXEGqfkdUeMSbIu.TD9ugngGSJxPZiy.lEzpn2cBuBpKg.
+preferences:
+  forms:
+    contact_us_form:
+      columns:
+        - datestamp
+        - name
+        - email
+        - telephone
+  collections:
+    pages:
+      after_save: continue_editing
